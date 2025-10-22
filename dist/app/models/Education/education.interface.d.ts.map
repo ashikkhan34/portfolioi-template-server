@@ -1,0 +1,1 @@
+{"version":3,"file":"education.interface.d.ts","sourceRoot":"","sources":["../../../../src/app/models/Education/education.interface.ts"],"names":[],"mappings":"AACA,MAAM,WAAW,UAAU;IACzB,WAAW,EAAE,MAAM,CAAC;IACpB,MAAM,EAAE,MAAM,CAAC;IACf,KAAK,EAAE,MAAM,CAAC;IACd,SAAS,EAAE,MAAM,CAAC;IAClB,OAAO,CAAC,EAAE,MAAM,CAAC;CAClB"}

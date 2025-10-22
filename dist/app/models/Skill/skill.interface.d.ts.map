@@ -1,0 +1,1 @@
+{"version":3,"file":"skill.interface.d.ts","sourceRoot":"","sources":["../../../../src/app/models/Skill/skill.interface.ts"],"names":[],"mappings":"AAAA,MAAM,WAAW,MAAM;IACrB,IAAI,EAAE,MAAM,CAAC;IACb,KAAK,CAAC,EAAE,MAAM,CAAC;IACf,IAAI,CAAC,EAAE,MAAM,CAAC;IACd,QAAQ,CAAC,EAAE,MAAM,CAAC;CACnB"}
